@@ -1,0 +1,6 @@
+numpy>=1.24
+opencv-python-headless>=4.8
+pytest>=7.0
+
+# Raspberry Pi only (install via apt, not pip):
+#   sudo apt install -y python3-picamera2 python3-gpiozero
